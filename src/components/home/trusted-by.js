@@ -1,4 +1,3 @@
-import AgencyElevation from '../../images/agency-elevation.svg';
 import EclipseFoundation from '../../images/eclipse-foundation.png';
 import GitpodLogo from '../../images/gitpod.svg';
 import Ideacraft from '../../images/idc.svg'
@@ -56,11 +55,6 @@ const StyledTrustedBy = styled.section`
 
   .ideacraft {
     transform: scale(.95);
-  }
-
-  .agency-elevation {
-    transform: scale(.9);
-    opacity: .8;
   }
 
   .logrocket {
@@ -124,12 +118,6 @@ const companies = [
     img: EclipseFoundation,
     alt: 'Eclipse Foundation',
     className: 'eclipse-foundation'
-  },
-  {
-    url: 'https://www.agencyelevation.com',
-    img: AgencyElevation,
-    alt: 'Agency Elevation',
-    className: "agency-elevation"
   },
 ];
 
