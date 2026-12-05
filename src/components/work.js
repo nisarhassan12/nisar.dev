@@ -1,4 +1,3 @@
-import AgencyElevation from '../images/agency-elevation.jpg';
 import ContributeDev from '../images/contribute-dev.png';
 import DasjoAt from '../images/dasjo-at.png'
 import DevXConf from '../images/devxconf.png';
@@ -61,13 +60,6 @@ const projects = [
     url: 'https://portfolio-template.surge.sh',
     repo: 'nisarhassan12/portfolio-template',
     tools: ['HTML', 'CSS', 'JavaScript'],
-  },
-  {
-    path: AgencyElevation,
-    description: "Website for Agency Elevation.",
-    title: 'agencyelevation.com',
-    url: 'https://www.agencyelevation.com/',
-    tools: ['React', 'Gatsby', 'Emotion']
   },
   {
     path: TheiaPreview,
